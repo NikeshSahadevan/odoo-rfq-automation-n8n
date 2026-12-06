@@ -16,3 +16,6 @@ An end-to-end AI-powered workflow automation built with **n8n**, **Google Gemini
 - **AI / LLM Parsing:** Google Gemini API
 - **ERP Integration:** Odoo 18/19 (JSON-RPC / API Key)
 - **Email Protocol:** Gmail IMAP
+
+## Automated Odoo Quotation Output
+![Odoo Sales Quotation Output](odoo-quotation-output.png)
